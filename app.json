@@ -1,0 +1,33 @@
+{
+  "id": "pomerium",
+  "recipe": "pomerium-v1",
+  "version": "0.34.2.1",
+  "publisher": "Lu Yifei",
+  "help": "https://github.com/LuYifei-TOS-Apps/tos-pomerium#readme",
+  "official": "https://www.pomerium.com/",
+  "platforms": ["x86_64", "aarch64"],
+  "category": ["Utilities"],
+  "languages": {
+    "en-us": {
+      "name": "Pomerium",
+      "auth": "Pomerium contributors",
+      "descript": "Route requests to internal web apps and apply identity-aware access policies.",
+      "important": "Binds to NAS loopback port 19184. Set up DNS, TLS and an identity provider before deploying. Community Edition terms apply.",
+      "release_note": "First TOS release with a local sample and persistent route configuration."
+    },
+    "zh-cn": {
+      "name": "Pomerium",
+      "auth": "Pomerium 贡献者",
+      "descript": "将请求转发到内部 Web 应用，并根据用户身份执行访问策略。",
+      "important": "绑定 NAS 本机回环端口 19184。部署前请配置 DNS、TLS 和身份提供商。适用社区版许可证。",
+      "release_note": "首次发布 TOS 版本，附带本地示例及持久化路由配置。"
+    },
+    "zh-hk": {
+      "name": "Pomerium",
+      "auth": "Pomerium 貢獻者",
+      "descript": "將請求轉發到內部網頁應用程式，並根據使用者身分執行存取策略。",
+      "important": "綁定 NAS 本機回環連接埠 19184。部署前請設定 DNS、TLS 和身分提供者。適用社群版授權條款。",
+      "release_note": "首次發佈 TOS 版本，附有本機範例及持久化路由設定。"
+    }
+  }
+}
